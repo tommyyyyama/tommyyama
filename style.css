@@ -1,0 +1,95 @@
+@charset "UTF-8";
+
+body,h1,h2,h3,ul,div,iframe,footer{
+  margin:0;
+  padding:0;
+  font-family: "helvetica",sans-serif;
+}
+
+html{
+  font-size:62.5%;
+  /*background-image:linear-gradient(0deg, #ffe5e5, #ffe5e5 40%, #ffe5e5);*/
+  background-image: url(images/back.png);
+  background-color: #ff99cc;
+  background-size: 50vw 33vh ;
+}
+
+body{
+  font-size:4rem;
+}
+
+img{
+  border:0;
+  vertical-align: top;
+}
+
+.topsection{
+  margin-top: 8vh;
+}
+
+#topcaption{
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+}
+
+#topimagep{
+  margin-top: 0;
+}
+
+#topimage{
+  width:50vw;
+  height:auto;
+}
+
+section{
+  text-align: center;
+  padding-top: 6vh;
+}
+
+.external{
+  text-align: center;
+  padding: 0.5vh 0 2vh 0;
+}
+
+.picks{
+  text-align: center;
+  /*padding: 0.1rem 0 0.2rem 0;*/
+  width: 100vw;
+  height: 100vh;
+}
+
+.picks iframe{
+  text-align: center;
+  /*padding: 0.1rem 0 0.2rem 0;*/
+}
+
+.picks p{
+  margin-bottom: 0;
+  text-align: center;
+  /*padding: 0.1rem 0 0.2rem 0;*/
+}
+
+.works{
+  background-color: #ffc0cb;
+  margin:0 2rem 0 2rem;
+  padding-bottom: 4rem;
+}
+
+.works p{
+  font-size: 3.2rem;
+  padding-left: 1rem;
+}
+
+@media screen and (min-width: 1024px){
+  iframe.aftertoggle.frame{
+  height:50vw;
+  transform: scale(4,1);
+  transform: translate(15vw,0)
+}
+}
+
+footer{
+  text-align: center;
+  margin-top: 50%;
+  margin-bottom: 10%;
+}
